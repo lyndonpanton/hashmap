@@ -1,0 +1,62 @@
+{
+  "name": "hashmap",
+  "version": "1.0.0",
+  "description": "An implementation of the HashMap data structure in JavaScript",
+  "keywords": [
+    "data",
+    "data",
+    "structure",
+    "algorithm",
+    "map",
+    "hash",
+    "hash",
+    "code",
+    "hashcode",
+    "hash",
+    "set",
+    "hashset",
+    "hash",
+    "map",
+    "hashmap",
+    "hash",
+    "table",
+    "hashtable",
+    "dsa",
+    "dsaa",
+    "capacity",
+    "load",
+    "factor",
+    "load",
+    "factor",
+    "key",
+    "value",
+    "key",
+    "value",
+    "key/value",
+    "operation",
+    "functino",
+    "set",
+    "get",
+    "has",
+    "remove",
+    "length",
+    "clear",
+    "keys",
+    "values",
+    "entries"
+  ],
+  "homepage": "https://github.com/lyndonpanton/hashmap#readme",
+  "bugs": {
+    "url": "https://github.com/lyndonpanton/hashmap/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lyndonpanton/hashmap.git"
+  },
+  "license": "ISC",
+  "author": "Lyndon Mykal Panton",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}

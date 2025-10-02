@@ -54,7 +54,14 @@ class HashMap {
     }
 
     remove(key) {
+        let hashCode = this.hash(key);
 
+        if (this.buckets[hashCode]) {
+            this.buckets[hashCode] = null;
+            return true;
+        } else {
+            return false;
+        }
     }
 
     length() {

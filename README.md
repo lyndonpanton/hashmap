@@ -2,7 +2,8 @@
 
 ## Description
 
-An implementation of the HashMap data structure in JavaScript.
+An implementation of the HashMap data structure in JavaScript. Only strings are
+supported for key names.
 
 ## Contents
 

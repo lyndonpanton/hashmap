@@ -65,7 +65,13 @@ class HashMap {
     }
 
     length() {
+        let total = 0;
 
+        for (let i = 0; i < this.buckets.length; i++) {
+            if (this.buckets[i]) total++;
+        }
+
+        return total;
     }
 
     clear() {

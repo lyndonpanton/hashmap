@@ -1,0 +1,33 @@
+/* General ********************************************************************/
+:root {
+
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body, html {
+    background-color: lightblue;
+
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS',
+            sans-serif;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: normal;
+}
+
+/* Reset **********************************************************************/
+button, input, select {
+    appearance: none;
+}
+
+/* Header *********************************************************************/
+
+
+
+/* Main ***********************************************************************/
+
+
+
+/* Footer *********************************************************************/

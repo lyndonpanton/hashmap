@@ -11,8 +11,26 @@ import HashMap from "./js/data/HashMap"
 
 // document.getElementsByTagName("body")[0].appendChild(image);
 
-let hashMap = new HashMap(16, 0.75);
+const test = new HashMap();
 
-console.log(hashMap.hash("Alice"));
-console.log(hashMap.hash("Bob"));
-console.log(hashMap.hash("Charlotte"));
+test.set("apple", "red");
+test.set("banana", "yellow");
+test.set("carrot", "orange");
+// test.set("cherry", "red");
+test.set("dog", "brown");
+test.set("elephant", "gray");
+test.set("frog", "green");
+test.set("grape", "purple");
+test.set("hat", "black");
+test.set("ice cream", "white");
+test.set("jacket", "blue");
+test.set("kite", "pink");
+test.set("lion", "golden");
+
+console.log(test.get("apple"));
+console.log(test.get("banana"));
+// console.log(test.get("cherry"));
+
+console.log(test.length());
+test.clear();
+console.log(test.length());

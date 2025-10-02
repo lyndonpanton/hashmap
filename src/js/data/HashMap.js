@@ -4,11 +4,11 @@ class HashMap {
     /**
      * @constructor
      * @param {Number} capacity 
-     * @param {Number} loadFactory 
+     * @param {Number} loadFactor 
      */
-    constructor(capacity, loadFactory) {
-        this.capacity = capacity;
-        this.loadFactory = loadFactory;
+    constructor() {
+        this.capacity = 16;
+        this.loadFactor = 0.75;
         this.buckets = [];
     }
 
@@ -75,7 +75,9 @@ class HashMap {
     }
 
     clear() {
-
+        for (let i = 0; i < this.buckets.length; i++) {
+            this.buckets[i] = null;
+        }
     }
 
     keys() {

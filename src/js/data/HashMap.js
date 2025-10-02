@@ -9,6 +9,7 @@ class HashMap {
     constructor(capacity, loadFactory) {
         this.capacity = capacity;
         this.loadFactory = loadFactory;
+        this.buckets = [];
     }
 
     /**
@@ -29,7 +30,13 @@ class HashMap {
     }
 
     set(key, value) {
+        /* See how to deal with collisions */
+        /* Increase bucket size when hash map reaches load factor */
+        let hashCode = this.hash(key);
 
+        this.buckets[hashCode] = {
+            key: value
+        };
     }
 
     get(key) {

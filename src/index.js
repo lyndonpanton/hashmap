@@ -12,3 +12,7 @@ import HashMap from "./js/data/HashMap"
 // document.getElementsByTagName("body")[0].appendChild(image);
 
 let hashMap = new HashMap(16, 0.75);
+
+console.log(hashMap.hash("Alice"));
+console.log(hashMap.hash("Bob"));
+console.log(hashMap.hash("Charlotte"));

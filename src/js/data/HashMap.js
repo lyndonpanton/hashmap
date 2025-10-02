@@ -103,7 +103,14 @@ class HashMap {
     }
 
     entries() {
+        let entries = [];
+        let i = 0;
 
+        for (let [key, value] in this.buckets) {
+            entries[i++] = [key, value];
+        }
+
+        return entries;
     }
 }
 

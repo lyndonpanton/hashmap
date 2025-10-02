@@ -40,11 +40,14 @@ class HashMap {
     }
 
     get(key) {
+        let hashCode = this.hash(key);
 
+        if (this.buckets[hashCode]) return this.buckets[hashCode];
+        return null;
     }
 
     has(key) {
-
+        
     }
 
     remove(key) {

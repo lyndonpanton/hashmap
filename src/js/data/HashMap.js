@@ -92,7 +92,14 @@ class HashMap {
     }
 
     values() {
+        let values = [];
+        let i = 0;
 
+        for (let [key, value] in this.buckets) {
+            values[i++] = value;
+        }
+
+        return values;
     }
 
     entries() {

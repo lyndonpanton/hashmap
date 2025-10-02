@@ -47,7 +47,10 @@ class HashMap {
     }
 
     has(key) {
-        
+        let hashCode = this.hash(key);
+
+        if (this.buckets[hashCode]) return true;
+        return false;
     }
 
     remove(key) {

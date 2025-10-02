@@ -28,5 +28,13 @@ supported for key names.
 
 - [Lyndon Mykal Panton (developer)](https://github.com/lyndonpanton)
 - [Repository](https://github.com/lyndonpanton/hash-map)
+- [Favicon Generator | Favicon.io](https://favicon.io/favicon-generator/)
+    - Text: H
+    - Background: Rounded
+    - Font Family: Pangolin
+    - Font Variant: Regular 400 Normal
+    - Font Size: 110
+    - Font Color: #FFFFFF
+    - Background Color: #5AF
 
 ## References

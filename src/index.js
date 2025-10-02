@@ -32,5 +32,7 @@ console.log(test.get("banana"));
 // console.log(test.get("cherry"));
 
 console.log(test.length());
-test.clear();
-console.log(test.length());
+// test.clear();
+// console.log(test.length());
+
+console.log(test.keys());

@@ -81,7 +81,14 @@ class HashMap {
     }
 
     keys() {
+        let keys = [];
+        let i = 0;
 
+        for (let [key, value] in this.buckets) {
+            keys[i++] = this.hash(key);
+        }
+
+        return keys;
     }
 
     values() {
